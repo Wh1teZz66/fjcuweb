@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <title>聯絡我們｜Mira Café</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Mira Café</h1>
+      <p>聯絡方式與意見回饋</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="about.html">關於我們</a></li>
+        <li><a href="menu.html">菜單總覽</a></li>
+        <li><a href="drinks.html">飲品介紹</a></li>
+        <li><a href="food.html">輕食介紹</a></li>
+        <li><a href="smart-order.html">智慧點餐系統</a></li>
+        <li><a href="store-info.html">門市資訊</a></li>
+        <li><a href="training.html">員工訓練</a></li>
+        <li><a href="csr.html">企業社會責任</a></li>
+        <li><a href="member.html">會員制度</a></li>
+        <li><a href="news.html">最新消息</a></li>
+        <li><a href="contact.html" class="active">聯絡我們</a></li>
+      </ul>
+    </nav>
+
+    <!-- 背景音樂播放器 -->
+    <div class="bgm-player">
+      <audio controls autoplay loop>
+        <source src="咖啡飄香.mp3" type="audio/mpeg" />
+        您的瀏覽器不支援音訊播放。
+      </audio>
+    </div>
+
+
+    <main class="main">
+      <h2>聯絡資訊</h2>
+
+      <img
+        src="images/contact_support.jpg"
+        alt="聯絡與客服概念圖片"
+        style="width: 100%; border-radius: 10px; margin: 16px 0;"
+      />
+
+      <p><strong>Email：</strong>service@miracafe-demo.com（示意）</p>
+      <p><strong>Instagram：</strong>@miracafe_demo</p>
+      <p><strong>Facebook：</strong>Mira Café 智慧咖啡館</p>
+
+      <h3>意見回饋表單（示意）</h3>
+      <p>以下為靜態展示，如需實際送出功能，可搭配後端或表單服務：</p>
+
+      <form>
+        <p>
+          姓名：<br />
+          <input type="text" name="name" style="width: 60%; padding: 4px" />
+        </p>
+        <p>
+          電子郵件：<br />
+          <input type="email" name="email" style="width: 60%; padding: 4px" />
+        </p>
+        <p>
+          訊息內容：<br />
+          <textarea
+            name="message"
+            rows="4"
+            style="width: 80%; padding: 4px"
+          ></textarea>
+        </p>
+        <p>
+          <button type="submit" disabled>送出（示意按鈕，無實際功能）</button>
+        </p>
+      </form>
+
+    </main>
+
+    <footer>
+      &copy; 2025 Mira Café. 本網站為餐旅資訊管理課程期末成果示意。
+    </footer>
+  </body>
+</html>
